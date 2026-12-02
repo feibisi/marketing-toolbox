@@ -30,7 +30,7 @@ const ADJECTIVES = {
     },
     tradition: {
         left: ['Timeless', 'Established', 'Trustworthy', '经典', '稳重'],
-        right: ['Modern', 'Disruptive', 'Cutting-edge', '先锋', '颠覆性']
+        right: ['Modern', 'Disruptive', 'Avant-garde', '先锋', '颠覆性']
     }
 };
 

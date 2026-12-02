@@ -1868,7 +1868,7 @@
     {
       "workflow_id": "go-to-market",
       "title": "05 获客与成交",
-      "description": "把上市计划、活动归因、线索选择和报价连成闭环。",
+      "description": "把上市计划、活动归因、线索选择和报价串成完整流程。",
       "main_site_path": "/workflows/go-to-market/",
       "tool_ids": [
         "strategy-toolkit:gtm-strategy",
